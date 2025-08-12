@@ -1,0 +1,104 @@
+{
+  "inventory": [
+    {
+      "productname": "Classic T-Shirt\t",
+      "category": "Clothing",
+      "description": "100% cotton, breathable fabric, casual wear.",
+      "price": "499",
+      "size": "L",
+      "quantity": "25",
+      "color": "White",
+      "id": 1
+    },
+    {
+      "productname": "Denim Jeans",
+      "category": "Clothing",
+      "description": "Slim fit, stretchable denim, everyday style.",
+      "price": "1299",
+      "size": "32",
+      "quantity": "11",
+      "color": "Black",
+      "id": 2
+    },
+    {
+      "productname": "Cotton Kurti\t",
+      "category": "Clothing",
+      "description": "Soft cotton, printed design, perfect for summer.",
+      "price": "799",
+      "size": "L",
+      "quantity": "11",
+      "color": "Pink",
+      "id": 3
+    },
+    {
+      "productname": "Sports Hoodie",
+      "category": "Clothing",
+      "description": "Fleece-lined, full zip, ideal for winter.",
+      "price": "1599",
+      "size": "XL",
+      "quantity": "2",
+      "color": "Grey",
+      "id": 4
+    },
+    {
+      "productname": "Silk Saree\t",
+      "category": "Clothing",
+      "description": "Handwoven silk with intricate embroidery.",
+      "price": "4999",
+      "size": "-",
+      "quantity": "1",
+      "color": "Red",
+      "id": 5
+    },
+    {
+      "productname": "Formal Shirt\t",
+      "category": "Clothing",
+      "description": "Slim fit, wrinkle-free fabric, office wear.",
+      "price": "999",
+      "size": "L",
+      "quantity": "8",
+      "color": "White",
+      "id": 6
+    },
+    {
+      "productname": "Ankle Socks Pack\t",
+      "category": "Accessories",
+      "description": "\tPack of 3 pairs, soft cotton blend.",
+      "price": "299",
+      "size": "Free",
+      "quantity": "5",
+      "color": "Multi",
+      "id": 7
+    },
+    {
+      "productname": "Backpack",
+      "category": "Accessories",
+      "description": "Durable material, laptop compartment.",
+      "price": "1299",
+      "size": "-",
+      "quantity": "80",
+      "color": "Black",
+      "id": 8
+    },
+    {
+      "productname": "Leather Wallet",
+      "category": "Accessories",
+      "description": "Genuine leather, multiple card slots.",
+      "price": "899",
+      "size": "-",
+      "quantity": "30",
+      "color": "Brown",
+      "id": 9
+    },
+    {
+      "productname": "Running Shoes\t",
+      "category": "Footwear",
+      "description": "Lightweight sports shoes with cushioned sole.",
+      "price": "2599",
+      "size": "9",
+      "quantity": "10",
+      "color": "White",
+      "id": 10
+    }
+  ]
+}
